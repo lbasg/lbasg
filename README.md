@@ -5,6 +5,7 @@ Welcome to my engineering lab.
 I'm a DevOps and Platform Engineer with a Systems Administration background.
 
 This repository is the entry point to my personal engineering lab, where I design and build practical projects focused on DevOps, Platform Engineering and Cloud technologies.
+
 ---
 
 # Engineering Journey
