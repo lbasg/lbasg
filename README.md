@@ -83,7 +83,6 @@ Each repository focuses on a specific area and is designed to be:
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=lbasg&" alt="lbasg" /></p>
 
-
 ---
 
 Thanks for visiting my profile!
