@@ -10,15 +10,15 @@ This GitHub profile is my personal engineering lab, where I build practical proj
 
 # Journey
 
-This portfolio is organized as a learning journey. Each repository focuses on a specific area and is designed to be:
+This portfolio is organized as a learning journey. 
+The objective is not only to learn new technologies, but also to understand how they work together.
+Each repository focuses on a specific area and is designed to be:
 
 - ✅ Practical
 - ✅ Executable
 - ✅ Well documented
 - ✅ Automated
 - ✅ Easy to reproduce
-
-The objective is not only to learn new technologies, but also to understand how they work together to build modern engineering platforms.
 
 ---
 
