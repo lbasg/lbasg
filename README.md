@@ -2,7 +2,7 @@
 
 Welcome to my GitHub profile.
 
-I'm a Platform Engineer with a Systems Administration background and several years of experience designing and operating DevOps platforms, CI/CD solutions and GitHub Enterprise environments.
+I'm a DevOps and Platform Engineer with a Systems Administration background.
 
 This GitHub profile is my personal engineering lab, where I build practical projects to deepen my knowledge while sharing reproducible, documented and production-inspired solutions.
 
@@ -39,7 +39,7 @@ Each repository focuses on a specific area and is designed to be:
 
 ---
 
-# Technical Areas
+# Areas of Interest
 
 ## Platform Engineering
 - Platform Architecture
