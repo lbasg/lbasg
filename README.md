@@ -1,17 +1,16 @@
 # Hi, I'm Lorea 👋
 
-Welcome to my GitHub profile.
+Welcome to my engineering lab.
 
 I'm a DevOps and Platform Engineer with a Systems Administration background.
 
-This GitHub profile is my personal engineering lab, where I build practical projects to deepen my knowledge while sharing reproducible, documented and production-inspired solutions.
-
+This repository is the entry point to my personal engineering lab, where I design and build practical projects focused on DevOps, Platform Engineering and Cloud technologies.
 ---
 
-# Journey
+# Engineering Journey
 
 This portfolio is organized as a learning journey. 
-The objective is not only to learn new technologies, but also to understand how they work together.
+The objective is not only to learn new technologies, but also to understand how they work together to build reliable engineering platforms.
 Each repository focuses on a specific area and is designed to be:
 
 - ✅ Practical
@@ -22,7 +21,7 @@ Each repository focuses on a specific area and is designed to be:
 
 ---
 
-# Journey Roadmap
+# Engineering Journey Roadmap
 
 | # | Repository | Focus | Status |
 |---|------------|-------|--------|
@@ -39,7 +38,7 @@ Each repository focuses on a specific area and is designed to be:
 
 ---
 
-# Areas of Interest
+# Focus Areas
 
 ## Platform Engineering
 - Platform Architecture
@@ -73,6 +72,8 @@ Each repository focuses on a specific area and is designed to be:
 
 # Certifications
 
+The following certifications support my practical experience in Cloud, DevOps and GitHub Enterprise administration.
+
 - Microsoft Certified: Azure Administrator Associate
 - Microsoft Certified: DevOps Engineer Expert
 - AWS Certified Cloud Practitioner
@@ -81,8 +82,5 @@ Each repository focuses on a specific area and is designed to be:
 
 ---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=lbasg&" alt="lbasg" /></p>
-
----
-
 Thanks for visiting my profile!
+Feel free to explore the repositories, provide feedback or follow my engineering journey.
